@@ -1,0 +1,21 @@
+seed: 42
+frames_per_video: 16
+pure_threshold: 0.75
+review_low: 0.45
+phone_conf_threshold: 0.25
+person_conf_threshold: 0.25
+min_valid_frame_ratio: 0.35
+train:
+  epochs: 100
+  lr: 0.0003
+  weight_decay: 0.0001
+  batch_size: 8
+  num_workers: 4
+  image_size: 224
+  use_amp: true
+  use_mixup: true
+  mixup_alpha: 0.2
+  use_fgsm: true
+  fgsm_epsilon: 0.003
+  label_smoothing: 0.05
+  ema_decay: 0.999
